@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Atalhos de teclado mais úteis para o DAW Reaper">
+    <link rel="stylesheet" href="main.css">
+    <title>Atalhos de Teclado (Reaper)</title>
+	
+  </head>
+  <body>
+    <header>
+      <h1>CSH42</h1>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      <nav id="menu" aria-label="Menu Principal">
+        <a href="index.html">Introdução</a>
+        <a href="efeitos.html">Efeitos</a>
+        <a href="glossary.html">Glossário</a>
+        <a href="atalhos.html">Atalhos</a>
+        <a href="edicao.html">Edição</a>
+        <a href="#participantes">Participantes</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <button id="topBtn" onclick="backToTop()">⬆ Voltar ao Topo</button>
+
+      <div class="title-div">
+		    <h2>Atalhos de teclado</h2>
+	    </div>
+      <p class="module-desc">Os atalhos de teclado são essenciais para otimizar seu fluxo de trabalho no Reaper. Lembre-se que muitos comandos podem ser customizados na <strong>Lista de Ações</strong> (atalho padrão "?"). Os comandos abaixo são baseados nas configurações padrão para Windows.</p>
+	  
+	    <section id="table-contents" aria-labelledby="table-contents-title">
+        <h3 id="table-contents-title">Índice</h3>
+        <nav aria-label="Índice">
+          <a href="#reproducao-gravacao">Reprodução, Gravação e Controle de Projeto</a>
+          <a href="#edicao-itens">Edição e Itens</a>
+          <a href="#controle-tracks">Controle de Tracks e Mixagem</a>
+          <a href="#zoom-scroll">Zoom e Scroll</a>
+        </nav>
+      </section>
+
+
+      <div aria-labelledby="reproducao-gravacao">
+
+        <article>
+          <h3 id="reproducao-gravacao">1. Reprodução, Gravação e Controle de Projeto</h3>
+          <table class="shortcut-table">
+            <thead>
+              <tr>
+                <th>Ação</th>
+                <th>Atalho</th>
+                <th>Função</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Play/Stop</td>
+                <td>Barra de Espaço</td>
+                <td>Inicia ou para a reprodução.</td>
+              </tr>
+              <tr>
+                <td>Gravar (Record)</td>
+                <td>Ctrl + R</td>
+                <td>Inicia a gravação (se a track estiver armada).</td>
+              </tr>
+              <tr>
+                <td>Alternar Repetição (Loop)</td>
+                <td>R</td>
+                <td>Ativa/desativa o modo de repetição (loop) na seleção de tempo.</td>
+              </tr>
+              <tr>
+                <td>Início do Projeto</td>
+                <td>W ou Home</td>
+                <td>Move o cursor de reprodução para o início.</td>
+              </tr>
+              <tr>
+                <td>Abrir Preferências</td>
+                <td>Ctrl + P</td>
+                <td>Acesso rápido às configurações gerais e de áudio.</td>
+              </tr>
+              <tr>
+                <td>Lista de Ações</td>
+                <td>? ou F4</td>
+                <td>Abre a janela para pesquisar, configurar ou criar qualquer função.</td>
+              </tr>
+              <tr>
+                <td>Desfazer Ação</td>
+                <td>Ctrl + Z</td>
+                <td>Desfaz a última ação.</td>
+              </tr>
+              <tr>
+                <td>Refazer Ação</td>
+                <td>Ctrl + Shift + Z</td>
+                <td>Refaz a última ação desfeita.</td>
+              </tr>
+			        <tr>
+                <td>Salvar Projeto</td>
+                <td>Ctrl + S</td>
+                <td>Grava todas as alterações feitas no projeto.</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+
+      <div aria-labelledby="edicao-itens">
+        <article>
+          <h3 id="edicao-itens">2. Edição e Itens</h3>
+          <table class="shortcut-table">
+            <thead>
+              <tr>
+                <th>Ação</th>
+                <th>Atalho</th>
+                <th>Função</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cortar Item(s)</td>
+                <td>Ctrl + X</td>
+                <td>Corta o(s) item(s) selecionado(s) para a área de transferência.</td>
+              </tr>
+              <tr>
+                <td>Copiar Item(s)</td>
+                <td>Ctrl + C</td>
+                <td>Copia o(s) item(s) selecionado(s) para a área de transferência.</td>
+              </tr>
+              <tr>
+                <td>Colar Item(s)</td>
+                <td>Ctrl + V</td>
+                <td>Cola o item na posição do cursor.</td>
+              </tr>
+              <tr>
+                <td>Dividir Item (Split)</td>
+                <td>S</td>
+                <td>Divide o item selecionado na posição do cursor. É um atalho fundamental no Reaper.</td>
+              </tr>
+              <tr>
+                <td>Juntar Itens ("Glue")</td>
+                <td>G</td>
+                <td>"Cola" os itens selecionados para editá-los simultaneamente.</td>
+              </tr>
+              <tr>
+                <td>Mudar Take (Próximo/Anterior)</td>
+                <td>T</td>
+                <td>T troca de take, entre as versões daquele item.</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+
+      <div aria-labelledby="controle-tracks">
+        <article>
+          <h3 id="controle-tracks">3. Controle de Tracks e Mixagem</h3>
+          <table class="shortcut-table">
+            <thead>
+              <tr>
+                <th>Ação</th>
+                <th>Atalho</th>
+                <th>Função</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Nova Track</td>
+                <td>Ctrl + T</td>
+                <td>Cria uma nova track (faixa).</td>
+              </tr>
+              <tr>
+                <td>Mostrar/Esconder Mixer</td>
+                <td>Ctrl + M</td>
+                <td>Alterna a visibilidade da janela do Mixer.</td>
+              </tr>
+              <tr>
+                <td>Mutar Track/Item</td>
+                <td>Alt + M</td>
+                <td>Alterna o Mute para a track ou item selecionado. O resultado depende do foco.</td>
+              </tr>
+              <tr>
+                <td>Solar Track (Solo)</td>
+                <td>Customizável no menu de ações ("?")</td>
+                <td>Alterna o Solo na track selecionada, permitindo ouvir apenas ela.</td>
+              </tr>
+              <tr>
+                <td>Ativar/Desativar Snap</td>
+                <td>Alt + S</td>
+                <td>Alterna a função de Snap (ajuste à grade) do projeto.</td>
+              </tr>
+              <tr>
+                <td>Automação de Volume</td>
+                <td>V</td>
+                <td>Mostra ou esconde a linha de automação de volume da track selecionada.</td>
+              </tr>
+              <tr>
+                <td>Automação de Pan</td>
+                <td>P</td>
+                <td>Mostra ou esconde a linha de automação de pan da track selecionada.</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+
+      <div aria-labelledby="zoom-scroll">
+        <article>
+          <h3 id="zoom-scroll">4. Zoom e Scroll</h3>
+          <table class="shortcut-table">
+            <thead>
+              <tr>
+                <th>Ação</th>
+                <th>Atalho</th>
+                <th>Função</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Zoom Horizontal</td>
+                <td>Rolar Scroll do Mouse</td>
+                <td>Aplica zoom horizontalmente no ponto do cursor/mouse.</td>
+              </tr>
+              <tr>
+                <td>Zoom Vertical (Tracks)</td>
+                <td>Ctrl + Rolar Scroll do Mouse</td>
+                <td>Aplica zoom vertical nas tracks (muda a altura).</td>
+              </tr>
+              <tr>
+                <td>Scroll Horizontal</td>
+                <td>Alt + Rolar Scroll do Mouse</td>
+                <td>Percorre/scrolla a linha do tempo horizontalmente.</td>
+              </tr>
+              <tr>
+                <td>Scroll Vertical</td>
+                <td>Ctrl + Alt + Rolar Scroll</td>
+                <td>Percorre/scrolla a linha do tempo verticalmente.</td>
+              </tr>
+              <tr>
+                <td>Zoom para o fim do Item</td>
+                <td>Z</td>
+                <td>Redireciona a visualização para o fim do item selecionado.</td>
+              </tr>
+			        <tr>
+                <td>Zoom para o início do Item</td>
+                <td>Shift + Z</td>
+                <td>Redireciona a visualização para o início do item selecionado.</td>
+              </tr>
+              <tr>
+                <td>Selecionar Todos os Itens</td>
+                <td>Alt + A</td>
+                <td>Seleciona todos os itens no projeto.</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+
+    </main>
+
+    <aside id="participantes">
+      <h2>Participantes</h2>
+      <p>Amanda Jury Nakamura<br>Larissa Rodrigues de Oliveira<br>Vitor Gabriel Andrade Teixeira<br>Eduardo Gubert Brodzinski<br>Íris Andreas Siemann Locatelli<br>Coordenação: Leonelo Dell Anhol Almeida</p>
+    </aside>
+
+    <footer id="feedback">
+      <p>
+        O projeto <strong>Sinfonia para Todos (Reaper) v2</strong> é uma adaptação de
+        <a target="_blank" title="Redirecionamento para site externo." href="https://repositorios.dainf.ct.utfpr.edu.br/s/aid/item/177">Sinfonia para Todos (Reaper)</a>
+        por
+        <br>
+        Arthur M. de Oliveira,
+        Edison F. Furusato Oda,
+        Gabriel M. C. Akiba,
+        Gustavo M. de Almeida,
+        Laura F. Pelisson e
+        Leonardo B. de Melo.
+        <br>
+        <br>
+        Por sua vez, <strong>Sinfonia para Todos (Reaper)</strong> foi adaptado do projeto original
+        <a target="_blank" title="Redirecionamento para site externo." href="https://repositorios.dainf.ct.utfpr.edu.br/s/aid/item/157"> Sinfonia para todos</a>
+        por
+        <br>
+        Bruno Rafael de Almeida,
+        Ian Fenato da Silva Cordeiro,
+        Lucas Arceno de Lima,
+        Pedro Morais Mendes e
+        Thiago A. Oliveira.
+        <br>
+        <br>
+        Licenciado por
+        <a
+          href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1"
+          target="_blank"
+          title="Redirecionamento para site externo."
+          rel="license noopener noreferrer"
+          style="display: inline-block"
+          >CC BY-NC-SA 4.0
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"
+            alt="Selo da licença Creative Commons"
+          >
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"
+            alt="Selo da categoria BY"
+          >
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"
+            alt="Selo da categoria Non-Comercial"
+          >
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1"
+            alt="Selo da categoria Share Alike "
+          >
+        </a>
+      </p>
+    </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("menu");
+      nav.classList.toggle("active");
+    }
+
+    const topBtn = document.getElementById("topBtn");
+
+    window.onscroll = function () {
+      if (document.documentElement.scrollTop > 300) {
+        topBtn.style.display = "block";
+      } else {
+        topBtn.style.display = "none";
+      }
+    };
+
+    function backToTop() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  </script>
+  
+  </body>
+</html>

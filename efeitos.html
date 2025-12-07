@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Blog com vídeos do YouTube e descrições acessíveis">
+    <link rel="stylesheet" href="main.css">
+    <title>Blog de Vídeos</title>
+  </head>
+  <body>
+    <header>
+      <h1>CSH42</h1>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      <nav id="menu" aria-label="Menu Principal">
+        <a href="index.html">Introdução</a>
+        <a href="efeitos.html">Efeitos</a>
+        <a href="glossary.html">Glossário</a>
+        <a href="atalhos.html">Atalhos</a>
+        <a href="edicao.html">Edição</a>
+        <a href="#participantes">Participantes</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <button id="topBtn" onclick="backToTop()">⬆ Voltar ao Topo</button>
+
+      <div class="title-div">
+        <h2>Módulo 2: Efeitos</h2>
+        <button id="toggleAll" class="toggle-all-btn">
+          Expandir todas as descrições
+        </button>
+      </div>
+
+      <p class="module-desc">
+        Os tutoriais desse módulo ensinam como baixar e instalar novos efeitos no Reaper, além da gravação e inserção de arquivos de mídia.
+        <br>
+        Prepare-se para um <strong>desafio</strong> que te ajudará a pôr em prática seu conhecimento.
+      </p>
+
+      <section id="table-contents" aria-labelledby="table-contents-title">
+        <h3 id="table-contents-title">Índice</h3>
+        <nav aria-label="Índice">
+          <a href="#video1">Gravação de Mídia</a>
+          <a href="#video2">Instalação de Efeitos</a>
+          <a href="#desafio">Desafio</a>
+          <a href="#videoSolucao">Solução</a>
+        </nav>
+      </section>
+
+      <div aria-labelledby="video1">
+        <article>
+          <h3 id="video1">Gravação de Mídia</h3>
+
+          <details>
+            <summary class="toggle-btn">Mostrar descrição</summary>
+            <p>
+              <strong>1. Configuração do dispositivo de entrada</strong>
+              <br>
+              No menu superior, vá em <em>Options > Preferences</em>. Ou utilize o atalho <em>Ctrl + P</em>.
+              <br>
+              Em <em>Device > Input device</em>, selecione seu dispositivo de entrada.
+            </p>
+            <p>
+              <strong>2. Habilite a faixa para gravação</strong>
+              <br>
+              Clique no botão vermelho da sua faixa e mantenha ou mude a opção para <strong>Input 1</strong>.
+            </p>
+            <p>
+              <strong>3. Gravar</strong>
+              <br>
+              Da mesma forma que você gravou o MIDI no módulo passado, apenas clique no botão vermelho de <strong>Gravar</strong> ou utilize o atalho <em>Ctrl + R</em>.
+              <br><br>
+              Apenas certifique-se que retirou da gravação qualquer faixa que não deseja gravar. Para fazer isso, verifique cada faixa e clique no botão vermelho se ele estiver claro para desativar a gravação para aquela faixa.
+              <br><br>
+              Também é possível silenciar faixas para que elas não te atrapalhem durante a gravação. Vá na faixa que deseja selenciar e clique no botão <strong>M</strong>.
+            </p>
+          </details>
+
+          <iframe
+            src="https://www.youtube.com/embed/h1u1ayX1pyc?si=HGI6zW83c0cMVJjl"
+            title="Vídeo 1: Gravação de Mídia"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </article>
+      </div>
+
+      <div aria-labelledby="video2">
+        <article>
+          <h3 id="video2">Instalação de Efeitos</h3>
+
+          <details>
+            <summary class="toggle-btn">Mostrar descrição</summary>
+            <p>
+              <strong>1. Busca na internet</strong>
+              <br>
+              Tenha muito cuidado ao pesquisar os efeitos na internet, principalmente com links suspeitos e tentativas de golpe. Se não tem experiência ao utilizar a web, busque ajuda de alguém que você confie.
+              <br><br>
+              Também é possível acessar a <a
+                href="https://cartilha.cert.br/fasciculos/"
+                target="_blank"
+                title="Redirecionamento para site externo."
+                >Cartilha de Segurança para Internet</a
+              > para acessar uma série de fascículos sobre segurança.
+            </p>
+            <p>
+              <strong>2. Baixando um drumkit</strong>
+              <br>
+              Como exemplo de instalação de efeitos, vamos baixar uma bateria para utilizarmos em nossa produção.
+              <br><br>
+              Acesse o site <a
+                href="https://stevenslatedrums.com/ssd5/#SSD5FREE"
+                target="_blank"
+                title="Redirecionamento para site externo."
+                >Steven Slate Drums</a
+              > e siga as instruções:
+            </p>
+            <ul>
+              <li>Em SSD 5.5 Free, clique em <strong>Try SSD 5.5 Freee Now</strong></li>
+              <li>Crie uma conta (lembre-se que estará dando informações para o site, caso tenha dúvidas, as tire com alguém de confiança)</li>
+              <li>Baixe o installer do SSD 5.5 Free para seu sistema operacional</li>
+              <li>Avance pelos passos da instalação <em>(Eu Concordo > Instalar > Concluir)</em></li>
+              <li>Clique em <strong>Install</strong> em SSD 5.5 Free</li>
+              <li>Feche o Reaper, caso esteja aberto</li>
+              <li>Marque a caixa de <strong>Plugin</strong> e clique em <strong>Install</strong></li>
+            </ul>
+            <p>
+              <strong>3. Testar se o plugin foi instalado</strong>
+              <br>
+              Crie uma nova faixa, clique em <strong>FX</strong> e vá em <em>Instruments</em>.
+              <br>
+              Deveria haver um efeito com o nome <strong>SSDSampler5 (Steven Slate)</strong>
+            </p>
+            <p>
+              <strong>4. Coloque a bateria na faixa</strong>
+              <br>
+              Dê um clique duplo em <strong>SSDSampler5</strong> na janela de efeitos.
+              <br>
+              Selecione um <em>Kit Preset</em>.
+              <br>
+              Vá em <em>Map</em> e verifique quais sons estão associados com quais notas do MIDI.
+              <br>
+              Feche a janela de efeitos e insira um novo item MIDI <em>(Insert > New MIDI Item)</em>.
+            </p>
+          </details>
+
+          <iframe
+            src="https://www.youtube.com/embed/zXtE5HcQS_A?si=r1HgRQEF71o_EKtq"
+            title="Vídeo 2: Instalação de Efeitos"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </article>
+      </div>
+
+      <div aria-labelledby="desafio" class="secao-desafio">
+        <article>
+          <h3 id="desafio">Desafio</h3>
+          <p>
+            Depois de assistir todos os vídeos desse módulo, você está pronto para gravar a guitarra com efeitos e a bateria dentro do REAPER!
+            <br><br>
+            <em>
+              Seu desafio será gravar o riff principal de "Highway to Hell" e utilizar efeitos para deixar o mais próximo possível da original.
+              <br>
+              Além disso, você também terá que criar a bateria do primeiro verso, utilizando o drumkit que instalamos no vídeo anterior.
+            </em>
+            <br><br>
+            Se você não conseguir conectar uma guitarra para gravar dentro do Reaper, é possível gravar com o celular (ou buscar um áudio de outra forma) e inserir no programa indo em <em>Insert > Media file</em>.
+            <br><br>
+            Caso tenha dificuldades, lembre-se que pode voltar aos vídeos anteriores.
+            Depois que finalizar, veja o vídeo de solução e compare sua produção!
+            <br><br>
+            <small>Dica: quando tiver em dúvida sobre como é a música, escute a original.</small>
+          </p>
+          <iframe
+            src="https://www.youtube.com/embed/UchMiOfwc80?si=Dn6N-SQk1mMK4Run"
+            title="Vídeo 3: Desafio"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </article>
+      </div>
+
+      <div aria-labelledby="videoSolucao">
+        <article>
+          <h3 id="videoSolucao">Solução</h3>
+          <details>
+            <summary class="toggle-btn">Mostrar descrição</summary>
+            <p>
+              <strong>1.</strong> Gravar a guitarra
+            </p>
+            <p>
+              <strong>2.</strong> Ajustar tamanho da gravação e replicar várias vezes
+            </p>
+            <p>
+              <strong>3.</strong> Mover o item MIDI da bateria para onde inicia a bateria na música
+            </p>
+            <p>
+              <strong>4.</strong> Abra a janela de efeitos e o item MIDI da bateria para achar os sons corretos
+            </p>
+            <p>
+              <strong>5.</strong> Crie a bateria com o MIDI
+            </p>
+            <p>
+              <strong>6.</strong> Replique o MIDI da bateria
+            </p>
+            <p>
+              <strong>7.</strong> Insira os efeitos da guitarra
+              <br>
+              No caso da solução apresentada, foi utilizado o Neural Amp Modeler, um simulador de amplificador para guitarra.
+              <br>
+              Também foi aplicada a <strong>Compressão</strong>, indo em <em>Dynamics > ReaComp</em> e selecionando o preset <strong>distorted electric guitar</strong>.
+              <br>
+              Por último, foi aplicado o <strong>EQ</strong>, indo em <em>EQ > ReaEQ</em> e selecionando o preset <strong>Basic 11 band Marshall</strong>
+            </p>
+            <p>
+              <strong>Observação</strong>
+              <br>
+              Não houve tempo para a criação de tutoriais para instalação de outros efeitos e para explicar como aplicar os efeitos mais comuns, como compressão, EQ, delay e reverb.
+              <br><br>
+              Apesar disso, foram cobertas as maiorias das funcionalidades essenciais do Reaper, então é esperado que outros tutoriais online sejam suficientes para continuar sua jornada de produção!
+            </p>
+          </details>
+          <iframe
+            src="https://www.youtube.com/embed/_UG94-MkWTc?si=X432XmWMmBgtAVMh"
+            title="Vídeo 4: Solução do Desafio"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </article>
+      </div>
+    </main>
+
+    <aside id="participantes">
+      <h2>Participantes</h2>
+      <p>Amanda Jury Nakamura<br>Larissa Rodrigues de Oliveira<br>Vitor Gabriel Andrade Teixeira<br>Eduardo Gubert Brodzinski<br>Íris Andreas Siemann Locatelli<br>Coordenação: Leonelo Dell Anhol Almeida</p>
+    </aside>
+
+    <footer id="feedback">
+      <p>
+        O projeto <strong>Sinfonia para Todos (Reaper) v2</strong> é uma adaptação de
+        <a target="_blank" title="Redirecionamento para site externo." href="https://repositorios.dainf.ct.utfpr.edu.br/s/aid/item/177">Sinfonia para Todos (Reaper)</a>
+        por
+        <br>
+        Arthur M. de Oliveira,
+        Edison F. Furusato Oda,
+        Gabriel M. C. Akiba,
+        Gustavo M. de Almeida,
+        Laura F. Pelisson e
+        Leonardo B. de Melo.
+        <br>
+        <br>
+        Por sua vez, <strong>Sinfonia para Todos (Reaper)</strong> foi adaptado do projeto original
+        <a target="_blank" title="Redirecionamento para site externo." href="https://repositorios.dainf.ct.utfpr.edu.br/s/aid/item/157"> Sinfonia para todos</a>
+        por
+        <br>
+        Bruno Rafael de Almeida,
+        Ian Fenato da Silva Cordeiro,
+        Lucas Arceno de Lima,
+        Pedro Morais Mendes e
+        Thiago A. Oliveira.
+        <br>
+        <br>
+        Licenciado por
+        <a
+          href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1"
+          target="_blank"
+          title="Redirecionamento para site externo."
+          rel="license noopener noreferrer"
+          style="display: inline-block"
+          >CC BY-NC-SA 4.0
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"
+            alt="Selo da licença Creative Commons"
+          >
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"
+            alt="Selo da categoria BY"
+          >
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"
+            alt="Selo da categoria Non-Comercial"
+          >
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1"
+            alt="Selo da categoria Share Alike "
+          >
+        </a>
+      </p>
+    </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("menu");
+      nav.classList.toggle("active");
+    }
+
+    const topBtn = document.getElementById("topBtn");
+
+    window.onscroll = function () {
+      if (document.documentElement.scrollTop > 300) {
+        topBtn.style.display = "block";
+      } else {
+        topBtn.style.display = "none";
+      }
+    };
+
+    function backToTop() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.getElementById("toggleAll").addEventListener("click", function () {
+      const detailsElements = document.querySelectorAll("details");
+      const allExpanded = [...detailsElements].every((details) => details.open);
+
+      detailsElements.forEach((details) => {
+        details.open = !allExpanded; // Expande se pelo menos um estiver fechado, colapsa se todos estiverem abertos
+      });
+
+      this.textContent = allExpanded
+        ? "Expandir todas as descrições"
+        : "Colapsar todas as descrições";
+    });
+  </script>
+  
+  </body>
+</html>

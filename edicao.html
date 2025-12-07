@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Blog com vídeos do YouTube e descrições acessíveis">
+    <link rel="stylesheet" href="main.css">
+    <title>Blog de Vídeos</title>
+	
+  </head>
+  <body>
+    <header>
+      <h1>CSH42</h1>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      <nav id="menu" aria-label="Menu Principal">
+        <a href="index.html">Introdução</a>
+        <a href="efeitos.html">Efeitos</a>
+        <a href="glossary.html">Glossário</a>
+        <a href="atalhos.html">Atalhos</a>
+        <a href="edicao.html">Edição</a>
+        <a href="#participantes">Participantes</a>
+      </nav>
+    </header>
+
+        <main id="main-content">
+      <button id="topBtn" onclick="backToTop()">⬆ Voltar ao Topo</button>
+
+      <div class="title-div">
+        <h2>Módulo 3: Edição</h2>
+        <button id="toggleAll" class="toggle-all-btn">
+          Expandir todas as descrições
+        </button>
+      </div>
+
+      <p class="module-desc">
+        Este módulo detalha as ferramentas cruciais para manipular e organizar áudios e itens MIDI, tornando o processo de produção no Reaper mais eficiente e profissional.
+        <br>
+        Aprenda a cortar, mover, agrupar e aplicar transições suaves em suas gravações.
+      </p>
+
+      <section id="table-contents" aria-labelledby="table-contents-title">
+        <h3 id="table-contents-title">Índice</h3>
+        <nav aria-label="Índice">
+          <a href="#video1">Edição Básica e Duplicação</a>
+          <a href="#video2">Ferramentas Essenciais de Edição</a>
+          <a href="#video3">Fade in/out e Crossfade</a>
+          <a href="#video4">Seleção e Edição com Grupos</a>
+        </nav>
+      </section>
+
+      <section aria-labelledby="video1">
+        <article>
+          <h3 id="video1">Edição Básica e Duplicação</h3>
+
+          <details>
+            <summary class="toggle-btn">Mostrar descrição</summary>
+            <p>
+              Este vídeo cobre os comandos de manipulação de itens mais utilizados no dia a dia da edição, permitindo corrigir erros ou replicar trechos rapidamente.
+            </p>
+            <h4><a onclick="pularPara('60xZuzHSdgg',10)" class="subitem-link">Controle de Projeto</a></h4>
+            <ul>
+              <li><strong>Desfazer Ação (Undo):</strong> <span class="atalho">Ctrl + Z</span> - Reverte a última ação feita.</li>
+              <li><strong>Refazer Ação (Redo):</strong> <span class="atalho">Ctrl + Shift + Z</span> - Restaura a ação desfeita.</li>
+              <li><strong>Salvar Projeto:</strong> <span class="atalho">Ctrl + S</span> - Salva o projeto até a última alteração.</li>
+            </ul>
+            <h4><a onclick="pularPara('60xZuzHSdgg',50)" class="subitem-link">Edição de Itens</a></h4>
+            <ul>
+              <li><strong>Copiar Item:</strong> <span class="atalho">Ctrl + C</span> - Copia o item selecionado para a área de transferência.</li>
+              <li><strong>Colar Item:</strong> <span class="atalho">Ctrl + V</span> - Cola o item da área de transferência na posição do cursor.</li>
+              <li><strong>Cortar Item:</strong> <span class="atalho">Ctrl + X</span> - Remove o item selecionado e o move para a área de transferência.</li>
+              <li><strong>Deletar Item:</strong> <span class="atalho">Del</span> - Remove o item selecionado.</li>
+              <li><strong>Duplicar Item:</strong> <span class="atalho">Ctrl + arrastar o item</span> - Cria uma cópia exata do item ao arrastá-lo.</li>
+            </ul>
+          </details>
+
+          <iframe
+            src="https://www.youtube.com/embed/60xZuzHSdgg"
+            title="Vídeo 1: Edição Básica e Duplicação"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            id="meuPlayerJS-60xZuzHSdgg"
+          ></iframe>
+        </article>
+      </section>
+
+      <section aria-labelledby="video2">
+        <article>
+          <h3 id="video2">Ferramentas Essenciais de Edição</h3>
+
+          <details>
+            <summary class="toggle-btn">Mostrar descrição</summary>
+            <p>
+              Aprenda a usar ferramentas avançadas para maior precisão no posicionamento e na alteração do conteúdo dos seus itens de áudio.
+            </p>
+            <h4>Controle de Posição (Snap e Grid)</h4>
+            <ul>
+              <li><strong>Snap (Alinhamento):</strong> <span class="atalho">Alt + S</span> (ou ícone de ímã) - Ativa ou desativa o alinhamento com os compassos (grid). Se desativado, o item pode ser colocado em qualquer ponto da linha do tempo com mais liberdade.</li>
+              <li><strong>Ignorar Snap Temporariamente:</strong> <span class="atalho">Segurar Shift enquanto arrasta um item</span> - Permite mover o item livremente, ignorando o grid temporariamente.</li>
+            </ul>
+            <h4>Dividir, Cortar e Mover Conteúdo</h4>
+            <ul>
+              <li><strong>Dividir Itens (Split):</strong> <span class="atalho">Selecionar item + S</span> - Divide o item selecionado na posição do cursor.</li>
+              <li><strong>Desfazer Divisões (Heal Split):</strong> <span class="atalho">Selecionar itens -> botão direito -> Heal Split</span> - Junta as partes de um item que foi dividido, voltando ao estado original.</li>
+              <li><strong>Cortar (Trim) Itens:</strong> <span class="atalho">Arrastar ao redor do item</span> - Redimensiona o item, retirando partes indesejadas ou voltando a partes cortadas anteriormente.</li>
+              <li><strong>Cortar Rápido:</strong> <span class="atalho">Arrastar ao redor do item + Shift apertado</span> - Permite cortar o item alinhando com a grade vertical temporariamente.</li>
+              <li><strong>Mover o Áudio Dentro do Item:</strong> <span class="atalho">Alt + mover o item</span> - Ajusta o conteúdo (o áudio ou MIDI) dentro do item sem mover o item em si na linha do tempo.</li>
+              <li><strong>Acelerar e Desacelerar:</strong> <span class="atalho">Alt + arrastar o canto inicial ou final do item</span> - Permite alterar a velocidade (tempo) do item.</li>
+            </ul>
+          </details>
+
+          <iframe
+            src="https://www.youtube.com/embed/UzZAHDSP_tA"
+            title="Vídeo 2: Ferramentas Essenciais de Edição"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </article>
+      </section>
+
+      <section aria-labelledby="video3">
+        <article>
+          <h3 id="video3">Fades e Transições de Áudio</h3>
+
+          <details>
+            <summary class="toggle-btn">Mostrar descrição</summary>
+            <p>
+              Fade in e out são aumentos ou decrementos suaves do volume no início ou no fim dos áudios. No fade in, o volume do item começa zerado e, de acordo com alguma curva, sobe ao 100%; e o fade out é o contrário, vai de 100% para 0% no fim do item. Fades são interessantes para deixar trechos mais agradáveis.
+              <br><br>
+              O <strong>Crossfade</strong> ocorre quando dois itens de áudio se sobrepõem, e o Reaper aplica automaticamente um Fade Out no item de baixo e um Fade In no item de cima. Isso garante uma transição suave entre os clipes, sendo fundamental para emendas de áudio.
+            </p>
+            <h4>Fade In/Out</h4>
+            <ul>
+              <li><strong>Ajustar Fade:</strong> <span class="atalho">Canto superior do início ou do fim do item</span> - Clique e arraste para ajustar o fade in (início) e o fade out (fim).</li>
+              <li><strong>Ajustar Curva:</strong> <span class="atalho">Canto superior do início ou do fim do item + botão direito</span> - Ajusta a curva de volume, alterando como o volume sobe ou desce.</li>
+              <li><strong>Fade Automático:</strong> Fade in e fade out são aplicados automaticamente após dividir um item (split).</li>
+              <li><strong>Desativar Fade Automático:</strong> <span class="atalho">Ctrl + P -> Project -> Media Item Default</span> e desativar <span class="atalho">Create automatic fade-in/fade-out for new items</span>.</li>
+              <li><strong>Mudar Curva e Duração Padrão:</strong> Na mesma tela do item anterior, pode-se alterar o formato da curva padrão, em <span class="atalho">default fade-in/fade-out shape</span>.
+            </ul>
+            <h4>Crossfade</h4>
+            <ul>
+              <li><strong>Crossfade Automático:</strong> Ativado por um ícone (parecido com uma corrente quebrada). Se não selecionado, os áudios tocam ao mesmo tempo (sobrepostos) quando um é arrastado sobre o outro.</li>
+              <li><strong>Ajuste Rápido:</strong> <span class="atalho">Options -> Trim content behind media items when editing</span> - Ao arrastar um item sobre o outro, o item de cima corta o item de baixo, facilitando o ajuste rápido de sobreposição.</li>
+            </ul>
+          </details>
+
+          <iframe
+            src="https://www.youtube.com/embed/XXXXXX3"
+            title="Vídeo 3: Fades e Transições de Áudio"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </article>
+      </section>
+
+      <section aria-labelledby="video4">
+        <article>
+          <h3 id="video4">Seleção e Edição com Grupos</h3>
+
+          <details>
+            <summary class="toggle-btn">Mostrar descrição</summary>
+            <p>
+              Aprenda como selecionar múltiplos itens de forma eficiente e como agrupá-los para realizar edições sincronizadas.
+            </p>
+            <h4>Seleção de Itens</h4>
+            <ul>
+              <li><strong>Selecionar Tudo:</strong> <span class="atalho">Ctrl + A</span> - Seleciona todos os itens no projeto (dependendo do foco).</li>
+              <li><strong>Seleção Individual:</strong> <span class="atalho">Ctrl + selecionar</span> - Adiciona ou remove itens da seleção, um por um.</li>
+              <li><strong>Seleção Contínua:</strong> <span class="atalho">Shift + selecionar</span> - Seleciona todos os itens entre o primeiro item clicado e o último.</li>
+              <li><strong>Seleção em Área:</strong> <span class="atalho">Arrastar com o botão direito do mouse</span> - Seleciona todos os itens dentro da área retangular desenhada.</li>
+            </ul>
+            <p><strong>Observação:</strong> Todos os itens selecionados podem ser cortados, movidos, acelerados, desacelerados e ter seu conteúdo ajustado simultaneamente. O Fade In/Out, no entanto, deve ser ajustado individualmente.</p>
+            
+            <h4>Editar com Grupos</h4>
+            <p>Itens agrupados são úteis para mover vários itens, sejam MIDI ou gravações de áudio, que pertencem a um grupo lógico (ex: todos os elementos de bateria). Itens de um grupo são facilmente movíveis e mais fáceis de serem editados após a seleção.</p>
+            <ul>
+              <li><strong>Agrupar Itens:</strong> <span class="atalho">Selecionar itens + G</span>. Também é possível fazer grupos através do menu do botão direito, clicando em <span class="atalho">Group</span> e depois na opção <span class="atalho">Group items</span>.</li>
+              <li><strong>Desagrupar Itens:</strong> <span class="atalho">Selecionar itens + U</span>. Também  pode-se retirar itens do grupo pelo menu do botão direito, clicando em <span class="atalho">Group</span> e depois na opção <span class="atalho">Remove items from group</span>.</li>
+              <li><strong>Selecionar o Grupo Inteiro:</strong> <span class="atalho">Selecionar um item do grupo + Ctrl + G</span>.</li>
+              <li><strong>Seleção Automática do Grupo:</strong> Uma configuração pode ser feita para selecionar automaticamente todos os itens do grupo quando um deles for clicado. Essa opção está no menu do ícone de corrente ao lado do ícone de crossfade: <span class="atalho">Selecting one item selects group</span>.</li>
+              <li><strong>Desabilitar Grupos:</strong> Clique no ícone de corrente. Isso desabilita a funcionalidade de grupos por completo, permitindo que todos os itens sejam editados como se fossem independentes.</li>
+            </ul>
+          </details>
+
+          <iframe
+            src="https://www.youtube.com/embed/XXXXXX4"
+            title="Vídeo 4: Seleção e Edição com Grupos"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </article>
+      </section>
+
+    </main>
+
+    <aside id="participantes">
+      <h2>Participantes</h2>
+      <p>Amanda Jury Nakamura<br>Larissa Rodrigues de Oliveira<br>Vitor Gabriel Andrade Teixeira<br>Eduardo Gubert Brodzinski<br>Íris Andreas Siemann Locatelli<br>Coordenação: Leonelo Dell Anhol Almeida</p>
+    </aside>
+
+    <footer id="feedback">
+      <p>
+        O projeto <strong>Sinfonia para Todos (Reaper) v2</strong> é uma adaptação de
+        <a target="_blank" title="Redirecionamento para site externo." href="https://repositorios.dainf.ct.utfpr.edu.br/s/aid/item/177">Sinfonia para Todos (Reaper)</a>
+        por
+        <br>
+        Arthur M. de Oliveira,
+        Edison F. Furusato Oda,
+        Gabriel M. C. Akiba,
+        Gustavo M. de Almeida,
+        Laura F. Pelisson e
+        Leonardo B. de Melo.
+        <br>
+        <br>
+        Por sua vez, <strong>Sinfonia para Todos (Reaper)</strong> foi adaptado do projeto original
+        <a target="_blank" title="Redirecionamento para site externo." href="https://repositorios.dainf.ct.utfpr.edu.br/s/aid/item/157"> Sinfonia para todos</a>
+        por
+        <br>
+        Bruno Rafael de Almeida,
+        Ian Fenato da Silva Cordeiro,
+        Lucas Arceno de Lima,
+        Pedro Morais Mendes e
+        Thiago A. Oliveira.
+        <br>
+        <br>
+        Licenciado por
+        <a
+          href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1"
+          target="_blank"
+          title="Redirecionamento para site externo."
+          rel="license noopener noreferrer"
+          style="display: inline-block"
+          >CC BY-NC-SA 4.0
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"
+            alt="Selo da licença Creative Commons"
+          >
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"
+            alt="Selo da categoria BY"
+          >
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"
+            alt="Selo da categoria Non-Comercial"
+          >
+
+          <img
+            class="cc-icons"
+            src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1"
+            alt="Selo da categoria Share Alike "
+          >
+        </a>
+      </p>
+    </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("menu");
+      nav.classList.toggle("active");
+    }
+
+    const topBtn = document.getElementById("topBtn");
+
+    window.onscroll = function () {
+      if (document.documentElement.scrollTop > 300) {
+        topBtn.style.display = "block";
+      } else {
+        topBtn.style.display = "none";
+      }
+    };
+
+    function backToTop() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.getElementById("toggleAll").addEventListener("click", function () {
+      const detailsElements = document.querySelectorAll("details");
+      const allExpanded = [...detailsElements].every((details) => details.open);
+
+      detailsElements.forEach((details) => {
+        details.open = !allExpanded; // Expande se pelo menos um estiver fechado, colapsa se todos estiverem abertos
+      });
+
+      this.textContent = allExpanded
+        ? "Expandir todas as descrições"
+        : "Colapsar todas as descrições";
+    });
+  </script>
+  <script>
+      function pularPara(id,segundos) {
+        var iframe = document.getElementById('meuPlayerJS-'+id);
+
+        // nova URL com ?start=SEGUNDOS
+        var novaUrl = 'https://www.youtube.com/embed/' + id + '?start=' + segundos + '&autoplay=1';
+
+        // 3. Atualiza o atributo 'src' do iframe para a nova URL
+        if (iframe) {
+          iframe.src = novaUrl;
+        }
+      }
+    </script>
+  </body>
+</html>
